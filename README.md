@@ -7,7 +7,7 @@
 
 - 🌱 I'm currently learning **Artificial intelligence and machine learning**
 
-- 💬 Ask me about **Ask me about my projects.**
+- 💬 Ask me about **my projects if you want .**
 
 - 📫 How to reach me **ge24876@gtiit.edu.cn**
 
