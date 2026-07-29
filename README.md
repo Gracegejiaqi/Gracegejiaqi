@@ -2,9 +2,6 @@
 
 ### GTIIT - mathematics with computer science
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Gracegejiaqi&label=Profile views&color=0e75b6&style=flat" alt="Gracegejiaqi" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Gracegejiaqi" alt="Gracegejiaqi" /></a> </p>
 
 - 🔭 I'm currently working on **a machine learning project**
 
