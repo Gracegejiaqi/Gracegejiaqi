@@ -1,26 +1,26 @@
 # Hi 👋, I'm Jiaqi Ge
 
-### GTIIT - mathematics with computer science
+### B.Sc. in Mathematics with Computer Science at Guangdong Technion – Israel Institute of Technology
 
 
-- 🔭 I'm currently working on **a machine learning project**
+- 🔭 I study how to prune Mixture-of-Experts models at MBZUAI with Prof. Lijie Hu.
 
-- 🌱 I'm currently learning **Artificial intelligence and machine learning**
+- 🌱 My research also covers software agents and document classification with Fourier Sliced-Wasserstein embeddings.
 
-- 💬 Ask me about **my projects if you want .**
+- **Publications:** [OrbitSelect](https://gracegejiaqi.github.io/#publications) (AAAI 2027, accepted) and [Know Before Fix](https://arxiv.org/abs/2607.11111) (ICSE 2027, accepted).
+
+- 💬 Ask me about [my projects](https://gracegejiaqi.github.io/#projects).
 
 - 📫 How to reach me **ge24876@gtiit.edu.cn**
 
 - ⚡ Fun fact **I hope everyone can be free to be themselves and be treated with equal respect.**
 
-- 👨‍💻 All of my projects are available at **[https://github.com/Gracegejiaqi/Gracegejiaqi.github.io](https://github.com/Gracegejiaqi/Gracegejiaqi.github.io)**
-
-- 📄 Know about my experiences **[https://gracegejiaqi.github.io/?v=48b860d](https://gracegejiaqi.github.io/?v=48b860d)**
+- [Personal website](https://gracegejiaqi.github.io/) · [CV](https://gracegejiaqi.github.io/assets/jiaqi-ge-cv.pdf?v=20261128)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/Gracegejiaqi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Gracegejiaqi" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/jiaqi-ge-535ab7290" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/jiaqi-ge-535ab7290" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/jiaqi-ge-535ab7290" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/jiaqi-ge-535ab7290" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
